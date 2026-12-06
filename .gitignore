@@ -1,0 +1,8 @@
+# Personal data stays on this machine
+data/pantry.json
+data/pantry.json.*.tmp
+data/uploads/
+data/backups/
+node_modules/
+.DS_Store
+test-results/

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f0e6">
+  <title>Pantry</title>
+  <link rel="preload" href="/fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2356642c'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='20' fill='%23f5f0e6' text-anchor='middle' font-style='italic'%3EP%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="issue left" id="issue-left"></div>
+      <a class="wordmark" href="#/">Pantry<em>.</em></a>
+      <div class="issue right" id="issue-right"></div>
+    </div>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#/" data-route="">Today</a>
+      <a href="#/kitchen" data-route="kitchen">Kitchen</a>
+      <a href="#/plan" data-route="plan">Week</a>
+      <a href="#/shop" data-route="shop">Shopping</a>
+      <a href="#/recipes" data-route="recipes">Recipes</a>
+      <a href="#/nutrition" data-route="nutrition">Nutrition</a>
+      <a href="#/taste" data-route="taste">Your table</a>
+    </nav>
+  </header>
+  <main id="app" tabindex="-1"><p class="empty">Setting the table…</p></main>
+  <footer class="colophon">
+    <span>Pantry · a local-first kitchen journal. Your data lives in <span class="code">data/pantry.json</span> on this computer.</span>
+    <span><a href="#/taste/integrations">What works offline vs. needs Claude Code</a></span>
+  </footer>
+  <nav class="tabbar" id="tabbar" aria-label="Main">
+    <a href="#/" data-route=""><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Today</a>
+    <a href="#/kitchen" data-route="kitchen"><svg viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M6 10h12M9 6v2M9 13v3"/></svg>Kitchen</a>
+    <a href="#/plan" data-route="plan"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="1.5"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Week</a>
+    <a href="#/shop" data-route="shop"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg>Shop</a>
+    <a href="#/more" data-route="more"><svg viewBox="0 0 24 24"><path d="M5 4h10a3 3 0 013 3v13H8a3 3 0 01-3-3z"/><path d="M5 17a3 3 0 013-3h10"/></svg>More</a>
+  </nav>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
